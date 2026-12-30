@@ -1,0 +1,159 @@
+{
+  "source": "https://canlab.science/data/papers.json",
+  "retrieved": "2026-12-23",
+  "records": {
+    "dehghani2026transcranial": {
+      "id": "dehghani2026transcranial",
+      "title": "Transcranial direct current stimulation of primary motor cortex reduces thermal pain",
+      "authors": [
+        "Dehghani, A.",
+        "Gantz, D. M.",
+        "Murphy, E. K.",
+        "Nitsche, M. A.",
+        "Halter, R. J.",
+        "Wager, T. D."
+      ],
+      "year": 2026,
+      "status": "published",
+      "journal": "Pain",
+      "doi": "10.1097/j.pain.0000000000003851",
+      "pmid": "41380142",
+      "links": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "url": "pdf/dehghani2026transcranial.pdf",
+          "url_original": "https://sites.dartmouth.edu/canlab/files/2026/03/transcranial_direct_current_stimulation_of_primary.15.pdf",
+          "version": "publisher"
+        },
+        {
+          "type": "code",
+          "label": "Code (GitHub)",
+          "url": "https://github.com/canlab/stimMAP_2025"
+        }
+      ]
+    },
+    "fathiy2026transcranial": {
+      "id": "fathiy2026transcranial",
+      "title": "Transcranial Alternating Current Stimulation for Pain: Mixed Evidence and the Path to Precision Neuromodulation",
+      "authors": [
+        "Fathi, Y.",
+        "Dehghani, A.",
+        "Gantz, D. M.",
+        "Liberati, G.",
+        "Wager, T. D."
+      ],
+      "year": 2026,
+      "status": "published",
+      "journal": "Brain Sciences",
+      "doi": "10.3390/brainsci16020152",
+      "pmid": "41750154",
+      "links": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "url": "pdf/fathiy2026transcranial.pdf",
+          "url_original": "https://sites.dartmouth.edu/canlab/files/2026/02/brainsci-16-00152-with-cover.pdf",
+          "version": "publisher"
+        }
+      ]
+    },
+    "dehghanitemporal": {
+      "id": "dehghanitemporal",
+      "title": "Temporal Interference Stimulation of the Motor Cortex Produces Frequency-Dependent Analgesia",
+      "authors": [
+        "Dehghani, A.",
+        "Gantz, D. M.",
+        "Murphy, E. K.",
+        "Halter, R. J.",
+        "Wager, T. D."
+      ],
+      "year": 2026,
+      "status": "preprint",
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.04.15.718797",
+      "pmid": "42079128",
+      "links": [
+        {
+          "type": "pdf",
+          "label": "PDF (preprint)",
+          "url": "pdf/dehghanitemporal.pdf",
+          "url_original": "pdf/dehghanitemporal.pdf",
+          "version": "preprint"
+        },
+        {
+          "type": "publisher",
+          "label": "online link",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.04.15.718797v1"
+        },
+        {
+          "type": "code",
+          "label": "Code (GitHub)",
+          "url": "https://github.com/canlab/tTIS_pain_2025"
+        }
+      ]
+    },
+    "zhangintensitydependent": {
+      "id": "zhangintensitydependent",
+      "title": "Intensity-dependent topographical expansion of sensory representations",
+      "authors": [
+        "Zhang, L.-B.",
+        "Dehghani, A.",
+        "Hu, L.",
+        "Sadil, P.",
+        "Losin, L.",
+        "Lindquist, M.",
+        "Wager, T. D."
+      ],
+      "year": 2026,
+      "status": "preprint",
+      "journal": "bioRxiv",
+      "doi": "10.64898/2026.06.05.730458",
+      "pmid": "42327160",
+      "links": [
+        {
+          "type": "pdf",
+          "label": "PDF (preprint)",
+          "url": "pdf/zhangintensitydependent.pdf",
+          "url_original": "pdf/zhangintensitydependent.pdf",
+          "version": "preprint"
+        },
+        {
+          "type": "publisher",
+          "label": "online link",
+          "url": "https://doi.org/10.64898/2026.06.05.730458"
+        }
+      ]
+    },
+    "dehghani2024independent": {
+      "id": "dehghani2024independent",
+      "title": "Independent effects of Transcranial Direct Current Stimulation (tDCS) and Social Influence on Pain",
+      "authors": [
+        "Dehghani, A.",
+        "Bango, C.",
+        "Murphy, E. K.",
+        "Halter, R. J.",
+        "Wager, T. D."
+      ],
+      "year": 2024,
+      "status": "published",
+      "journal": "Pain",
+      "doi": "10.1097/j.pain.0000000000003338",
+      "pmid": "39167466",
+      "links": [
+        {
+          "type": "pdf",
+          "label": "PDF",
+          "url": "pdf/dehghani2024independent.pdf",
+          "url_original": "https://sites.dartmouth.edu/canlab/files/2024/08/independent_effects_of_transcranial_direct_current.657.pdf",
+          "version": "publisher"
+        },
+        {
+          "type": "code",
+          "label": "Code (GitHub)",
+          "url": "https://github.com/canlab/stimMAP_2022_public"
+        }
+      ]
+    }
+  }
+}
